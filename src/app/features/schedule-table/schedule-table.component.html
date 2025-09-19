@@ -1,0 +1,6 @@
+<table>
+  <tr><th>Día</th><th>Hora</th><th>Asignatura</th></tr>
+  <tr *ngFor="let r of rows">
+    <td>{{ r.day }}</td><td>{{ r.slot }}</td><td>{{ r.subject }}</td>
+  </tr>
+</table>

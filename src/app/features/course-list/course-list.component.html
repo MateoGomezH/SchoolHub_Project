@@ -1,0 +1,6 @@
+<div class="cards">
+  <app-course-card *ngFor="let c of cs.courses(); trackBy: trackById" [course]="c"
+                   (click)="cs.select(c.id)"></app-course-card>
+</div>
+
+<p *ngIf="cs.selected()">Seleccionado: {{ cs.selected()!.name }}</p>

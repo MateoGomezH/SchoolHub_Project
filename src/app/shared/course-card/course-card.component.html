@@ -1,0 +1,11 @@
+<article class="card"
+  [ngClass]="{advanced: course.level==='advanced', basic: course.level==='basic'}"
+  [ngStyle]="{'border-color': levelColor(course.level)}">
+
+  <img [src]="course.image" [alt]="course.name">
+  <div class="body">
+    <h4>{{ course.name }}</h4>
+    <p>Horas: {{ course.hours }}</p>
+    <span class="chip">{{ course.level | uppercase }}</span>
+  </div>
+</article>

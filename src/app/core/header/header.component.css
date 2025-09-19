@@ -1,0 +1,4 @@
+header{display:flex;gap:1rem;align-items:center;justify-content:space-between;padding:.75rem 1rem;border-bottom:1px solid #ddd;}
+header.dark{background:#111;color:#eee;border-color:#333;}
+nav a{margin-right:.75rem;text-decoration:none;}
+nav a.active{font-weight:bold;text-decoration:underline;}

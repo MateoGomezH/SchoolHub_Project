@@ -1,0 +1,14 @@
+<ul>
+  <li *ngFor="let s of ss.students()">
+    <strong>{{ s.name }}</strong>
+    <span [ngStyle]="{'color': color(s.avg)}"> ({{ s.avg }})</span>
+
+    <span [ngSwitch]="s.status">
+      <em *ngSwitchCase="'activo'" class="ok">Activo</em>
+      <em *ngSwitchCase="'pendiente'" class="warn">Pendiente</em>
+      <em *ngSwitchDefault class="bad">Retirado</em>
+    </span>
+
+    <span *ngIf="s.avg<3" class="note"> — Reforzamiento recomendado</span>
+  </li>
+</ul>
