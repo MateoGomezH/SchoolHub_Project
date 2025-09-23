@@ -14,6 +14,9 @@ import { FooterComponent } from './core/footer/footer.component';
     </main>
     <app-footer></app-footer>
   `,
-  styles: [`.container{max-width:1100px;margin:0 auto;padding:1rem;}`]
+  styles: [`
+    :host{display:block}
+    .container{max-width:1100px;margin:0 auto;padding:clamp(1.5rem,4vw,3rem) clamp(1.25rem,5vw,3rem);display:flex;flex-direction:column;gap:2rem}
+  `]
 })
 export class AppComponent {}

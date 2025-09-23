@@ -1,4 +1,30 @@
-ul{list-style:none;padding:0}
-li{padding:.5rem 0;border-bottom:1px dashed #ddd}
-.ok{color:#2a9d8f}.warn{color:#e9c46a}.bad{color:#e76f51}
-.note{color:#888}
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  padding: 0.6rem 0;
+  border-bottom: 1px dashed var(--border-color);
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+.ok {
+  color: var(--status-ok);
+}
+
+.warn {
+  color: var(--status-warn);
+}
+
+.bad {
+  color: var(--status-bad);
+}
+
+.note {
+  color: var(--muted-text-color);
+}

@@ -1,1 +1,98 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  color-scheme: light;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --bg-color: #f3f4f8;
+  --surface-color: #ffffff;
+  --surface-shadow: 0 24px 48px rgba(15, 23, 42, 0.08);
+  --surface-shadow-soft: 0 16px 36px rgba(15, 23, 42, 0.06);
+  --text-color: #0f172a;
+  --muted-text-color: #4b5563;
+  --border-color: rgba(148, 163, 184, 0.35);
+  --focus-ring: rgba(59, 130, 246, 0.5);
+  --status-ok: #2a9d8f;
+  --status-warn: #d97706;
+  --status-bad: #dc2626;
+  --course-basic: #2a9d8f;
+  --course-basic-soft: rgba(42, 157, 143, 0.18);
+  --course-intermediate: #005f73;
+  --course-intermediate-soft: rgba(0, 95, 115, 0.18);
+  --course-advanced: #9b2226;
+  --course-advanced-soft: rgba(155, 34, 38, 0.2);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-color: #020617;
+  --surface-color: #0f172a;
+  --surface-shadow: 0 28px 65px rgba(2, 8, 23, 0.65);
+  --surface-shadow-soft: 0 22px 54px rgba(15, 23, 42, 0.45);
+  --text-color: #e2e8f0;
+  --muted-text-color: #94a3b8;
+  --border-color: rgba(148, 163, 184, 0.25);
+  --focus-ring: rgba(96, 165, 250, 0.45);
+  --status-ok: #4ade80;
+  --status-warn: #facc15;
+  --status-bad: #f87171;
+  --course-basic: #34d399;
+  --course-basic-soft: rgba(52, 211, 153, 0.18);
+  --course-intermediate: #38bdf8;
+  --course-intermediate-soft: rgba(56, 189, 248, 0.18);
+  --course-advanced: #fb7185;
+  --course-advanced-soft: rgba(251, 113, 133, 0.24);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-color);
+  color: var(--text-color);
+  font-family: inherit;
+  line-height: 1.6;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: rgba(96, 165, 250, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
