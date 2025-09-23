@@ -1,7 +1,7 @@
 <h2>Inicio</h2>
 
 <section *ngIf="ui.announcement() as msg">
-  <div class="banner" [ngClass]="{dark: ui.isDark()}">
+  <div class="banner">
     {{ msg }} — Hoy tenemos {{ courses.total() }} cursos y {{ students.total() }} estudiantes.
   </div>
 </section>

@@ -1,7 +1,4 @@
-<article class="card"
-  [ngClass]="{advanced: course.level==='advanced', basic: course.level==='basic'}"
-  [ngStyle]="{'border-color': levelColor(course.level)}">
-
+<article class="card" [attr.data-level]="course.level">
   <img [src]="course.image" [alt]="course.name">
   <div class="body">
     <h4>{{ course.name }}</h4>
